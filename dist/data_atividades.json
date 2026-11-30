@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-30T15:05:36",
+  "geradoEm": "2026-11-30T15:35:25",
   "statusOptions": [
     "Continuidade da Semana Anterior",
     "A Fazer",
@@ -47,7 +47,7 @@
     },
     {
       "id": "422c5ab5-32d3-81df-8362-f4b27113ceef",
-      "nome": "conferir detalhamento FL 27 LT 09  e depois duplicar para os LTs 22 e 23.",
+      "nome": "conferir detalhamento FL 27 LT 09 e depois duplicar para os LTs 22 e 23.",
       "setor": "José Arthur",
       "responsavel": "José Arthur",
       "prioridade": "Média",
