@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-07T02:59:56",
+  "geradoEm": "2026-12-07T10:57:08",
   "statusOptions": [
     "Continuidade da Semana Anterior",
     "A Fazer",
@@ -173,7 +173,7 @@
       "responsavel": "Felipe",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-11-30",
+      "semana": "2026-12-07",
       "obs": "",
       "origem": "Enviada de › RAS Obras › Guilherme"
     },
@@ -305,7 +305,7 @@
       "responsavel": "Felipe",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-11-30",
+      "semana": "2026-12-07",
       "obs": "",
       "origem": ""
     },
@@ -316,7 +316,7 @@
       "responsavel": "José Arthur",
       "prioridade": "Baixa",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-11-30",
+      "semana": "2026-12-07",
       "obs": "SEXTA 11/09",
       "origem": ""
     },
