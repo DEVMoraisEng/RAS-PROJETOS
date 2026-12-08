@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T15:12:12",
+  "geradoEm": "2026-12-08T17:08:14",
   "statusOptions": [
     "Continuidade da Semana Anterior",
     "A Fazer",
@@ -12,6 +12,50 @@
     "José Arthur"
   ],
   "atividades": [
+    {
+      "id": "430c5ab5-32d3-81f5-a45b-dfe9982cecd2",
+      "nome": "Fazer correções dos projetos de Goiânia",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-07",
+      "obs": "",
+      "origem": ""
+    },
+    {
+      "id": "430c5ab5-32d3-81ae-a7f0-c18307eac318",
+      "nome": "Finalizar pendencias do portal",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-07",
+      "obs": "",
+      "origem": ""
+    },
+    {
+      "id": "430c5ab5-32d3-81cf-9b2c-f2ae884abb2b",
+      "nome": "Finalizar os projetos restantes do Florença qds 37 e 38",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-07",
+      "obs": "",
+      "origem": ""
+    },
+    {
+      "id": "430c5ab5-32d3-819e-8a52-e929420b6c7b",
+      "nome": "EMITIR OS USOS DO SOLO DOS IPTUS IMPRESSOS",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-07",
+      "obs": "",
+      "origem": ""
+    },
     {
       "id": "429c5ab5-32d3-814a-b1a2-d1e954e73fff",
       "nome": "FL 27 QD 38 LT 12 E FL 27 QD 37 LT 08 E FL 29 QD 38 LT 11 E FL 29 QD 38 LT 12",
