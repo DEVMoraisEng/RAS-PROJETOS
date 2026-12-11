@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-11T11:29:50",
+  "geradoEm": "2026-12-11T17:34:17",
   "statusOptions": [
     "Continuidade da Semana Anterior",
     "A Fazer",
@@ -29,7 +29,7 @@
       "setor": "José Arthur",
       "responsavel": "José Arthur",
       "prioridade": "Média",
-      "status": "A Fazer",
+      "status": "Concluído",
       "semana": "2026-12-07",
       "obs": "",
       "origem": ""
@@ -51,7 +51,7 @@
       "setor": "José Arthur",
       "responsavel": "José Arthur",
       "prioridade": "Média",
-      "status": "A Fazer",
+      "status": "Concluído",
       "semana": "2026-12-07",
       "obs": "",
       "origem": ""
