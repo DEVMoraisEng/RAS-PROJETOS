@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-14T01:34:07",
+  "geradoEm": "2026-12-14T15:54:26",
   "statusOptions": [
     "Continuidade da Semana Anterior",
     "A Fazer",
@@ -12,6 +12,61 @@
     "José Arthur"
   ],
   "atividades": [
+    {
+      "id": "436c5ab5-32d3-81fa-81fd-e56c37071f52",
+      "nome": "revisar alertas e atividades em aberto na aba de documentos",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-14",
+      "obs": "",
+      "origem": ""
+    },
+    {
+      "id": "436c5ab5-32d3-810c-9926-c112a828319c",
+      "nome": "organizar mapas de vendas dos pendentes(referencia pbi gestão de vendas) e fazer os que não tem",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-14",
+      "obs": "",
+      "origem": ""
+    },
+    {
+      "id": "436c5ab5-32d3-817b-b6d8-cf275a2a7365",
+      "nome": "Fazer Manuais",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-14",
+      "obs": "",
+      "origem": ""
+    },
+    {
+      "id": "436c5ab5-32d3-8168-b375-dfe50dd09c57",
+      "nome": "revisar aba de alertas de obra e conferir se o preenchimento no mais controle esta correto",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-14",
+      "obs": "",
+      "origem": ""
+    },
+    {
+      "id": "436c5ab5-32d3-813a-8c95-fa54b5c0e3ad",
+      "nome": "Finalizar emissão de arts do florença",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-14",
+      "obs": "",
+      "origem": ""
+    },
     {
       "id": "430c5ab5-32d3-81f5-a45b-dfe9982cecd2",
       "nome": "Fazer correções dos projetos de Goiânia",
@@ -40,8 +95,8 @@
       "setor": "José Arthur",
       "responsavel": "José Arthur",
       "prioridade": "Média",
-      "status": "A Fazer",
-      "semana": "2026-12-07",
+      "status": "Concluído",
+      "semana": "2026-12-14",
       "obs": "",
       "origem": ""
     },
@@ -217,7 +272,7 @@
       "responsavel": "Felipe",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-07",
+      "semana": "2026-12-14",
       "obs": "",
       "origem": "Enviada de › RAS Obras › Guilherme"
     },
@@ -349,19 +404,8 @@
       "responsavel": "Felipe",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-07",
+      "semana": "2026-12-14",
       "obs": "",
-      "origem": ""
-    },
-    {
-      "id": "3cec5ab5-32d3-816f-bffd-dd1bb8aea2ba",
-      "nome": "AUTOMAÇÕES MANUAIS",
-      "setor": "José Arthur",
-      "responsavel": "José Arthur",
-      "prioridade": "Baixa",
-      "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-07",
-      "obs": "SEXTA 11/09",
       "origem": ""
     },
     {
