@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-17T15:49:23",
+  "geradoEm": "2026-12-18T15:46:37",
   "statusOptions": [
     "Continuidade da Semana Anterior",
     "A Fazer",
@@ -12,6 +12,17 @@
     "José Arthur"
   ],
   "atividades": [
+    {
+      "id": "439c5ab5-32d3-81aa-831a-c8dfa582c5b0",
+      "nome": "Ajustar projeto de cobertura externa - colocar apenas 6 vigotas na garagem.",
+      "setor": "Felipe",
+      "responsavel": "Felipe",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-24",
+      "obs": "",
+      "origem": "Enviada de › RAS Obras › Guilherme"
+    },
     {
       "id": "436c5ab5-32d3-810e-8ab1-e547ad0b1829",
       "nome": "Verificar a possibilidade de colocar apenas 6 vigotas de 14cm nos projetos padrão na região da garagem",
@@ -29,7 +40,7 @@
       "setor": "José Arthur",
       "responsavel": "José Arthur",
       "prioridade": "Média",
-      "status": "A Fazer",
+      "status": "Concluído",
       "semana": "2026-12-14",
       "obs": "",
       "origem": ""
@@ -40,7 +51,7 @@
       "setor": "José Arthur",
       "responsavel": "José Arthur",
       "prioridade": "Média",
-      "status": "A Fazer",
+      "status": "Concluído",
       "semana": "2026-12-14",
       "obs": "",
       "origem": ""
@@ -62,7 +73,7 @@
       "setor": "José Arthur",
       "responsavel": "José Arthur",
       "prioridade": "Média",
-      "status": "A Fazer",
+      "status": "Concluído",
       "semana": "2026-12-14",
       "obs": "",
       "origem": ""
@@ -73,7 +84,7 @@
       "setor": "José Arthur",
       "responsavel": "José Arthur",
       "prioridade": "Média",
-      "status": "A Fazer",
+      "status": "Concluído",
       "semana": "2026-12-14",
       "obs": "",
       "origem": ""
