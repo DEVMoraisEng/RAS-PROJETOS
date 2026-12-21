@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-20T15:15:33",
+  "geradoEm": "2026-12-21T18:58:23",
   "statusOptions": [
     "Continuidade da Semana Anterior",
     "A Fazer",
@@ -12,6 +12,160 @@
     "José Arthur"
   ],
   "atividades": [
+    {
+      "id": "43dc5ab5-32d3-8186-b169-d5ad4c75a3fc",
+      "nome": "NV9- POR EM PRATICA AS AUTOMAÇÕES PENDENTES",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-21",
+      "obs": "",
+      "origem": ""
+    },
+    {
+      "id": "43dc5ab5-32d3-8198-8fa1-e9142d7b9a33",
+      "nome": "NV4.1 - VERIFICAR OS PROCESSOS QUE A GENTE JA TEM AUTOMAÇÃO( LISTAR ELES) E LISTAR POSSIVEIS AUTOMAÇÕES QUE PODEMOS FAZER PARA O NOSSO SETOR",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-21",
+      "obs": "",
+      "origem": ""
+    },
+    {
+      "id": "43dc5ab5-32d3-81da-8ccc-c260d118d300",
+      "nome": "1 - DAR ENTRADA NA APROVAÇÃO DOS PROJETOS DO MACEIO",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-21",
+      "obs": "",
+      "origem": ""
+    },
+    {
+      "id": "43dc5ab5-32d3-81d7-a1f3-c81c441f6341",
+      "nome": "NV8 - CRIAR UM PROMPT PARA AUXILIAR NA CRIAÇÃO DE NOVOS MANUAIS",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-21",
+      "obs": "ENVIAR PARA A ia O PAPEL TIMBRADO DA MORAIS (PERGUNTAR PRA PAULA)",
+      "origem": ""
+    },
+    {
+      "id": "43dc5ab5-32d3-81d8-8eb0-ff9c06843851",
+      "nome": "NV7 - PROPOR MELHORIAS PARA OS MANUAIS JA EXISTENTES",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-21",
+      "obs": "",
+      "origem": ""
+    },
+    {
+      "id": "43dc5ab5-32d3-8166-bb08-d00caa523032",
+      "nome": "NV6 - LISTAR MANUAIS FALTANTES DO NOSSO SETOR",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-21",
+      "obs": "",
+      "origem": ""
+    },
+    {
+      "id": "43dc5ab5-32d3-8109-9619-d7b9163a7ca6",
+      "nome": "4 - LEVANTAR TODOS OS MANUAIS EXISTENTES, ALEM DOS MANUAIS DO SETOR DE PROJETOS. VAI HAVER UM DOCUMENTO PARA CADA",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-21",
+      "obs": "",
+      "origem": ""
+    },
+    {
+      "id": "43dc5ab5-32d3-8124-9ccd-fddfbc79c07b",
+      "nome": "3 - LEVANTAR TODOS OS MANUAIS JA EXISTENTES NO NOSSO SETOR (APA PROCESSOS DO MAIS CONTROLE)",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-21",
+      "obs": "",
+      "origem": ""
+    },
+    {
+      "id": "43dc5ab5-32d3-8194-9428-f6c49b22e70c",
+      "nome": "2 - TERMINAR OS PROMPTS DE AUTOMAÇÃO DA IA (MANUAL, ART, SCPO)",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-21",
+      "obs": "",
+      "origem": ""
+    },
+    {
+      "id": "43dc5ab5-32d3-81c8-8e8e-ffc0ca50cc31",
+      "nome": "NV5 - LEVAR AUTOMAÇÃO DO SCPO PARA O PORTAL E AUTOMATIZAR O PREENCHIMENTOS DAS INFORMAÇÕES COM BASE EM BANCOS DE DADOS JA EXISTENTES",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Alta",
+      "status": "A Fazer",
+      "semana": "2026-12-21",
+      "obs": "TEM QUE ESTAR PRONTO SE NÃO O CORO COME",
+      "origem": ""
+    },
+    {
+      "id": "43dc5ab5-32d3-8108-8ed3-d2151aa850ae",
+      "nome": "NV4 - SENTAR COM O SETOR DE SUPRIMENTOS E ALINHAR AONDE ELES CONSEGUEM DEIXAR ATUALIZADO NO MAIS CONTROLE TODAS AS MARCAS COMPRADAS DE MATERIAIS UTEIS PARA O MANUAL DE USO. (SE POSSIVEL DEIXAR NO ORÇAMENTO, PARA NÃO MUDAR A MARCA COM UMA OBRA QUE JA COMPROU UMA ANTIGA, SERIA O IDEAL)",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-21",
+      "obs": "",
+      "origem": ""
+    },
+    {
+      "id": "43dc5ab5-32d3-81b4-b54c-d1b3483862bf",
+      "nome": "NV3 - REPLICAR OS PROJETOS DO TERRBELA E EMITIR DOCUMENTAÇÃO",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-21",
+      "obs": "",
+      "origem": ""
+    },
+    {
+      "id": "43dc5ab5-32d3-8159-afdf-d71f364d84ea",
+      "nome": "NV2 - VERIFICAR AS ATIVIDADES EM ABERTO DO FLORENÇA ( FINALIZAR A ETAPA DOS PROJETOS QUE JA CRIEI) E DO MACEIO",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-21",
+      "obs": "",
+      "origem": ""
+    },
+    {
+      "id": "43dc5ab5-32d3-815d-a3a3-f4b495c306be",
+      "nome": "NV1 - VERIFICAR TODAS AS ATIVIDADES EM ABERTO NO PORTAL.",
+      "setor": "José Arthur",
+      "responsavel": "José Arthur",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-21",
+      "obs": "",
+      "origem": ""
+    },
     {
       "id": "439c5ab5-32d3-81aa-831a-c8dfa582c5b0",
       "nome": "Ajustar projeto de cobertura externa - colocar apenas 6 vigotas na garagem.",
@@ -30,7 +184,7 @@
       "responsavel": "Felipe",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-14",
+      "semana": "2026-12-21",
       "obs": "",
       "origem": "Enviada de › RAS Obras › João Marcos"
     },
@@ -294,7 +448,7 @@
       "responsavel": "Felipe",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-14",
+      "semana": "2026-12-21",
       "obs": "",
       "origem": "Enviada de › RAS Obras › Guilherme"
     },
@@ -426,7 +580,7 @@
       "responsavel": "Felipe",
       "prioridade": "Média",
       "status": "Continuidade da Semana Anterior",
-      "semana": "2026-12-14",
+      "semana": "2026-12-21",
       "obs": "",
       "origem": ""
     },
